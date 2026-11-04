@@ -1,0 +1,14 @@
+rhui:
+  use_config : True
+  source_clients: [ google-rhui-client-rhel9 ]
+  target_clients: [ google-rhui-client-rhel10 ]
+  cloud_provider: google
+  upgrade_files:
+    /usr/share/leapp-repository/repositories/system_upgrade/common/files/rhui/google/ca.crt : /etc/pki/rhui/
+    /usr/share/leapp-repository/repositories/system_upgrade/common/files/rhui/google/content.crt : /etc/pki/rhui/product/
+    /usr/share/leapp-repository/repositories/system_upgrade/common/files/rhui/google/key.pem : /etc/pki/rhui/
+    /usr/share/leapp-repository/repositories/system_upgrade/common/files/rhui/google/rh-cloud.repo : /etc/yum.repos.d/
+  rhui_target_repositories_to_use:
+    - rhui-rhel-10-for-x86_64-baseos-rhui-rpms
+    - rhui-rhel-10-for-x86_64-appstream-rhui-rpms
+    - google-compute-engine-el10-for-x86_64

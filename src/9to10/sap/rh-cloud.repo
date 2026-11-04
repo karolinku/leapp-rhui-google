@@ -1,0 +1,54 @@
+[rhui-rhel-10-for-x86_64-appstream-e4s-rhui-rpms]
+name=Red Hat Enterprise Linux 10 for x86_64 - AppStream - 4 years of updates from RHUI (RPMs)
+mirrorlist=https://rhui.googlecloud.com/pulp/mirror/content/e4s/rhel10/rhui/$releasever/x86_64/appstream/os
+enabled=1
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
+sslverify=1
+sslcacert=/etc/pki/rhui/ca.crt
+sslclientcert=/etc/pki/rhui/product/content.crt
+sslclientkey=/etc/pki/rhui/key.pem
+
+[rhui-rhel-10-for-x86_64-baseos-e4s-rhui-rpms]
+name=Red Hat Enterprise Linux 10 for x86_64 - BaseOS - 4 years of updates from RHUI (RPMs)
+mirrorlist=https://rhui.googlecloud.com/pulp/mirror/content/e4s/rhel10/rhui/$releasever/x86_64/baseos/os
+enabled=1
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
+sslverify=1
+sslcacert=/etc/pki/rhui/ca.crt
+sslclientcert=/etc/pki/rhui/product/content.crt
+sslclientkey=/etc/pki/rhui/key.pem
+
+[rhui-rhel-10-for-x86_64-highavailability-e4s-rhui-rpms]
+name=Red Hat Enterprise Linux 10 for x86_64 - High Availability - 4 years of updates from RHUI (RPMs)
+mirrorlist=https://rhui.googlecloud.com/pulp/mirror/content/e4s/rhel10/rhui/$releasever/x86_64/highavailability/os
+enabled=1
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
+sslverify=1
+sslcacert=/etc/pki/rhui/ca.crt
+sslclientcert=/etc/pki/rhui/product/content.crt
+sslclientkey=/etc/pki/rhui/key.pem
+
+[rhui-rhel-10-for-x86_64-sap-netweaver-e4s-rhui-rpms]
+name=Red Hat Enterprise Linux 10 for x86_64 - SAP NetWeaver - 4 years of updates from RHUI (RPMs)
+mirrorlist=https://rhui.googlecloud.com/pulp/mirror/content/e4s/rhel10/rhui/$releasever/x86_64/sap/os
+enabled=1
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
+sslverify=1
+sslcacert=/etc/pki/rhui/ca.crt
+sslclientcert=/etc/pki/rhui/product/content.crt
+sslclientkey=/etc/pki/rhui/key.pem
+
+[rhui-rhel-10-for-x86_64-sap-solutions-e4s-rhui-rpms]
+name=Red Hat Enterprise Linux 10 for x86_64 - SAP Solutions - 4 years of updates from RHUI (RPMs)
+mirrorlist=https://rhui.googlecloud.com/pulp/mirror/content/e4s/rhel10/rhui/$releasever/x86_64/sap-solutions/os
+enabled=1
+gpgcheck=1
+gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-redhat-release
+sslverify=1
+sslcacert=/etc/pki/rhui/ca.crt
+sslclientcert=/etc/pki/rhui/product/content.crt
+sslclientkey=/etc/pki/rhui/key.pem

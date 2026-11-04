@@ -1,0 +1,17 @@
+rhui:
+  use_config : True
+  source_clients: [ google-rhui-client-rhel9-sap ]
+  target_clients: [ google-rhui-client-rhel10-sap ]
+  cloud_provider: google
+  upgrade_files:
+    /usr/share/leapp-repository/repositories/system_upgrade/common/files/rhui/google-sap/ca.crt : /etc/pki/rhui/
+    /usr/share/leapp-repository/repositories/system_upgrade/common/files/rhui/google-sap/content.crt : /etc/pki/rhui/product/
+    /usr/share/leapp-repository/repositories/system_upgrade/common/files/rhui/google-sap/key.pem : /etc/pki/rhui/
+    /usr/share/leapp-repository/repositories/system_upgrade/common/files/rhui/google-sap/rh-cloud.repo : /etc/yum.repos.d/
+  rhui_target_repositories_to_use:
+    - rhui-rhel-10-for-x86_64-appstream-e4s-rhui-rpms
+    - rhui-rhel-10-for-x86_64-baseos-e4s-rhui-rpms
+    - rhui-rhel-10-for-x86_64-highavailability-e4s-rhui-rpms
+    - rhui-rhel-10-for-x86_64-sap-netweaver-e4s-rhui-rpms
+    - rhui-rhel-10-for-x86_64-sap-solutions-e4s-rhui-rpms
+    - google-compute-engine-el10-for-x86_64
